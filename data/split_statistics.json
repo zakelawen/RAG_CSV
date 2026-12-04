@@ -1,0 +1,52 @@
+{
+  "controlled": {
+    "train": {
+      "questions": 2940,
+      "instances": 5880,
+      "supporting": 2940,
+      "non_supporting": 2940,
+      "source_questions": {
+        "nq": 1239,
+        "triviaqa": 1701
+      }
+    },
+    "evaluation": {
+      "questions": 1500,
+      "instances": 3000,
+      "supporting": 1500,
+      "non_supporting": 1500,
+      "source_questions": {
+        "nq": 614,
+        "triviaqa": 886
+      }
+    },
+    "train_evaluation_question_overlap": 0
+  },
+  "natural": {
+    "train": {
+      "questions": 5880,
+      "instances": 5880,
+      "labels": {
+        "supporting": 2940,
+        "non_supporting": 2940
+      },
+      "source_instances": {
+        "nq": 2500,
+        "triviaqa": 3380
+      }
+    },
+    "evaluation": {
+      "questions": 2135,
+      "instances": 2135,
+      "labels": {
+        "supporting": 1399,
+        "non_supporting": 736
+      },
+      "source_instances": {
+        "nq": 1152,
+        "triviaqa": 983
+      }
+    },
+    "train_evaluation_question_overlap": 0
+  }
+}

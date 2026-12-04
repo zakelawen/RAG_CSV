@@ -1,0 +1,146 @@
+{
+ "seed": 42,
+ "seeds": [
+  42
+ ],
+ "validation_ratio": 0.1,
+ "csv": {
+  "steering_strength": 5.0,
+  "prototype_temperature": 0.1,
+  "max_epochs": 20,
+  "patience": 5,
+  "gradient_clip": 1.0
+ },
+ "models": {
+  "gemma2b": {
+   "batch_size": 8,
+   "learning_rate": 0.002,
+   "ema": 0.99,
+   "candidate_layers": {
+    "natural": [
+     [12, 16],
+     [12, 18],
+     [12, 20],
+     [14, 16],
+     [14, 18],
+     [14, 20],
+     [16, 18],
+     [16, 20]
+    ],
+    "controlled": [
+     [1, 14],
+     [1, 16],
+     [1, 18],
+     [3, 14],
+     [3, 16],
+     [3, 18]
+    ]
+   },
+   "submitted_layers": {
+    "natural": [14, 18],
+    "controlled": [1, 16]
+   }
+  },
+  "qwen3_4b": {
+   "batch_size": 4,
+   "learning_rate": 0.001,
+   "ema": 0.999,
+   "candidate_layers": {
+    "natural": [
+     [17, 18],
+     [17, 20],
+     [17, 22],
+     [17, 24],
+     [17, 26],
+     [19, 20],
+     [19, 22],
+     [19, 24],
+     [19, 26],
+     [21, 22],
+     [21, 24],
+     [21, 26],
+     [23, 24],
+     [23, 26],
+     [25, 26]
+    ],
+    "controlled": [
+     [4, 22],
+     [4, 24],
+     [4, 26],
+     [6, 22],
+     [6, 24],
+     [6, 26],
+     [8, 22],
+     [8, 24],
+     [8, 26]
+    ]
+   },
+   "submitted_layers": {
+    "natural": [21, 22],
+    "controlled": [6, 24]
+   }
+  },
+  "gemma9b": {
+   "batch_size": 12,
+   "learning_rate": 0.005,
+   "ema": 0.99,
+   "candidate_layers": {
+    "natural": [
+     [1, 34],
+     [1, 36],
+     [1, 38],
+     [3, 34],
+     [3, 36],
+     [3, 38]
+    ],
+    "controlled": [
+     [0, 28],
+     [0, 30],
+     [0, 32],
+     [2, 28],
+     [2, 30],
+     [2, 32]
+    ]
+   },
+   "submitted_layers": {
+    "natural": [1, 36],
+    "controlled": [0, 30]
+   }
+  }
+ },
+ "lambda_study": {
+  "models": [
+   "gemma2b",
+   "qwen3_4b"
+  ],
+  "values": [
+   0.5,
+   1.0,
+   2.0,
+   5.0,
+   10.0
+  ]
+ },
+ "ablation": {
+  "pca_dim": 16,
+  "lr_c": 1.0,
+  "max_iter": 1000
+ },
+ "qa": {
+  "threshold": 0.5,
+  "tau_study": [
+   0.3,
+   0.5,
+   0.7
+  ],
+  "max_context_docs": 10,
+  "max_doc_words": 120,
+  "max_input_tokens": 2048,
+  "max_new_tokens": 20
+ },
+ "layer_grid_offsets": [
+  -2,
+  0,
+  2
+ ]
+}

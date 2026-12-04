@@ -1,0 +1,15 @@
+numpy==2.2.6
+scikit-learn==1.8.0
+torch==2.10.0
+transformers==4.56.2
+vllm==0.24.0
+datasets==2.14.7
+faiss-cpu==1.13.2
+matplotlib==3.10.8
+pandas==2.3.3
+scipy==1.17.1
+requests==2.33.1
+tqdm==4.67.3
+PyYAML==6.0.3
+sentencepiece>=0.2.0
+accelerate>=1.0.0

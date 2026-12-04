@@ -1,0 +1,34 @@
+{
+  "target_llms": {
+    "gemma2b": {
+      "model_id": "google/gemma-2-2b",
+      "revision": "c5ebcd40d208330abc697524c919956e692655cf"
+    },
+    "qwen3_4b": {
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539"
+    },
+    "gemma9b": {
+      "model_id": "google/gemma-2-9b",
+      "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6"
+    }
+  },
+  "baselines": {
+    "llm_judge": {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+    },
+    "dus": {
+      "model_id": "hengranZhang/UtilityQwen1.7B",
+      "revision": "986a2ccbef147749fb29c3728a25ea1e4a1101df",
+      "subfolder": "UtilityQwen1.7B-model_checkpoint"
+    },
+    "self_rag": {
+      "model_id": "selfrag/selfrag_llama2_7b",
+      "revision": "190261383b0779ff66d2f95a73c7ad267d94b820"
+    },
+    "cross_encoder": {
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2"
+    }
+  }
+}
