@@ -5,7 +5,8 @@ Reliable RAG* (AAAI 2027).
 
 ![Overview of CSV-guided prototype classification](assets/framework.png)
 
-Retrievers rank passages by relevance, but a relevant passage does not always support the answer. We keep the target
+Retrievers rank passages by relevance, but a relevant passage does not always support the answer. Building on the
+Truthfulness Separator Vector (TSV) of [Park et al. (2025)](https://github.com/deeplearning-wisc/tsv), we keep the target
 LLM frozen, inject a single trainable **Context Separator Vector (CSV)** into one Transformer layer, and score each
 question–passage pair with a **prototype classifier** on the resulting hidden states. At inference, only passages whose
 answer-support score passes a threshold are given to the LLM, with no external model or reference answer.
@@ -51,3 +52,10 @@ bash run/ours_qa.sh gemma2b
 ```
 
 EM and F1 are written to `results/qa/summary.json`.
+
+## Acknowledgements
+
+The separator vector and the EMA prototype classifier follow TSV (Park et al., *Steer LLM Latents for Hallucination
+Detection*, ICML 2025). Parts of `code/csv_rag/model.py` and `code/csv_rag/train.py` are adapted from the
+[TSV code](https://github.com/deeplearning-wisc/tsv), released under the Apache License 2.0 (copy in
+`code/csv_rag/LICENSE_TSV`). The SePer baseline in `code/third_party/seper` keeps its original license.
