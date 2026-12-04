@@ -1,6 +1,5 @@
-# Portions of this file are adapted from TSV (Park et al., "Steer LLM Latents for Hallucination Detection", ICML 2025),
-# https://github.com/deeplearning-wisc/tsv, licensed under the Apache License 2.0 (see LICENSE_TSV in this directory).
-# Modified for supervised passage-level answer-support classification.
+# Parts of this file are based on code from TSV (https://github.com/deeplearning-wisc/tsv),
+# Apache License 2.0 (see LICENSE_TSV). Modified for this project.
 
 import gc
 
