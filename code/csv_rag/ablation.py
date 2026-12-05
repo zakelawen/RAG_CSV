@@ -55,7 +55,7 @@ def summarize(values):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--models", nargs="+", choices=MODELS, default=["gemma2b", "qwen3_4b"])
+    parser.add_argument("--models", nargs="+", choices=MODELS, default=["qwen3_4b", "gemma9b"])
     parser.add_argument("--batch-size", type=int, default=16)
     args = parser.parse_args()
     out_path = RESULTS / "csv" / "ablation.json"
